@@ -1,0 +1,10 @@
+//console.log(2+2)
+//console.log(1+2+5)
+//console.log(8/1)
+//console.log(2*5)
+//console.log(5>8)
+//console.log(7>2)
+//console.log(3==3)
+var currenttime=10
+console.log(currenttime>6 && currenttime<20)
+console.log("inter"+"net")
